@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "HeartDiseaseDataAnalysis: Cardiovascular Risk Prediction & Feature Selection Pipeline"
+message: "If you use this repository or notebooks, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Alireza
+    family-names: Lashkarbolooki
+repository-code: "https://github.com/AlirezaLashkar/HeartDiseaseDataAnalysis"
+url: "https://alirezalashkar.github.io/"
+license: MIT
+keywords:
+  - clinical-ml
+  - heart-disease
+  - machine-learning
+  - scikit-learn
+  - feature-selection
